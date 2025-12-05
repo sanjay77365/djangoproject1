@@ -1,0 +1,34 @@
+{% extends "index.html" %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {%block content6%}
+    <table border="5" style="color: brown;">
+        <tr>
+        <th>firstname</th>
+        <th>lastname</th>
+        <th>email</th>
+        <th>address</th>
+        <th>guardian</th>
+        <th>phonenumber</th>
+        </tr>
+
+        {% for i in data %}
+        <tr>
+            <td>{{i.student_id.first_name}}</td>
+            <td>{{i.student_id.last_name}}</td>
+            <td>{{i.student_id.email}}</td>
+            <td>{{i.student_id.address}}</td>
+            <td>{{i.guardian}}</td>
+        </tr>
+        {% endfor %}
+        </table>
+        {%endblock content6%}
+</body>
+</html>

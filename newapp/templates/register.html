@@ -1,0 +1,123 @@
+{% extends "index.html" %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+<body>
+{%block content2%}
+    <h1>student registration form</h1>
+{%endblock content2%}
+{%block content1%}
+{%endblock content1%}
+    <br>
+    <br>
+   {%block content6%}
+    <form action="" method="post" enctype="multipart/form-data" style="background-color:black ; text-align: center;">
+        {% csrf_token %}
+        username <input type="text" name="username" id="" placeholder="username",><br><br>
+        password <input type="password" name="password" id="" placeholder="password"><br><br>
+        first_name <input type="text" name="first_name" id="" placeholder="first name"><br><br>
+       last_name <input type="text" name="last_name" id="" placeholder="last_name"><br><br>
+        phone <input type="number" name="phone_number" id="" placeholder="number"><br><br>
+        email <input type="email" name="email" id="" placeholder="email"><br><br>
+        guardian <input type="text" name="guardian" id="" placeholder="guardian"><br><br>
+        address <input type="text" name="address" id=""><br><br>
+        <input type="submit" value="submit">
+    </form>
+    {%endblock content6%}
+    {%block content7%}
+   <h1>education is power</h1>
+   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+    Doloremque inventore accusamus ipsum itaque laborum, iusto
+     magni dolorum voluptas delectus expedita reiciendis nemo 
+     perferendis similique explicabo aperiam voluptatibus minima,
+      ut unde?</p>
+   {%endblock content7%}
+   {%block content8%} 
+   <img src="{% static 'assets/img/pngtree-college-students-celebrating-their-graduation-png-image_14994082.png' %}" alt="" width="600px">  
+{%endblock content8%}
+{%block content9%} 
+<h1>hello every one</h1>
+<p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+    Itaque vero sint exercitationem sequi aspernatur, unde,
+    mollitia perspiciatis deserunt ipsum repellat quisquam 
+    odit reprehenderit quasi fugiat veritatis rem, impedit 
+    corrupti ratione?Lorem, ipsum dolor sit amet consectetur 
+    adipisicing elit. Quos qui quia labore necessitatibus
+     aspernatur in error ea. Dignissimos assumenda saepe 
+     recusandae natus nemo cum magnam suscipit mollitia
+      explicabo autem! Quisquam?</p>
+  {%endblock content9%}  
+  {%block content10%} 
+  <a href="https://www.sabaricentralschool.com/infrastructure//">
+    <h3>SCHOOL</h3>
+  </a>
+  <p>Lorem ipsum dolor sit amet consectetur, 
+    adipisicing elit. Earum ab nam asperiores
+     debitis eum illum, doloribus, sunt quasi 
+     maiores molestiae facere aliquid, harum quidem 
+     dignissimos laboriosam quos illo praesentium atque.</p>
+  {%endblock content10%} 
+  {%block content11%} 
+  <a href="https://www.sabaricentralschool.com/faculty/">
+    <h3>ADMINISTRATION</h3>
+  </a>
+  <p>Lorem ipsum dolor sit amet consectetur, 
+    adipisicing elit. Earum ab nam asperiores
+     debitis eum illum, doloribus, sunt quasi 
+     maiores molestiae facere aliquid, harum quidem 
+     dignissimos laboriosam quos illo praesentium atque.</p>
+  {%endblock content11%}
+  {%block content12%} 
+  <a href="https://www.sabaricentralschool.com/facility/">
+    <h3>OVERALL</h3>
+  </a>
+  <p>Lorem ipsum dolor sit amet consectetur, 
+    adipisicing elit. Earum ab nam asperiores
+     debitis eum illum, doloribus, sunt quasi 
+     maiores molestiae facere aliquid, harum quidem 
+     dignissimos laboriosam quos illo praesentium atque.</p>
+  {%endblock content12%}
+   {%block content13%} 
+  <a href="https://www.sabaricentralschool.com/awards/">
+    <h3>ACHIEVEMENTS</h3>
+  </a>
+  <p>Lorem ipsum dolor sit amet consectetur, 
+    adipisicing elit. Earum ab nam asperiores
+     debitis eum illum, doloribus, sunt quasi 
+     maiores molestiae facere aliquid, harum quidem 
+     dignissimos laboriosam quos illo praesentium atque.</p>
+  {%endblock content13%}
+   {%block content14%} 
+  <a href="https://www.sabaricentralschool.com/school-history/">
+    <h3>HISTORY</h3>
+  </a>
+  <p>Lorem ipsum dolor sit amet consectetur, 
+    adipisicing elit. Earum ab nam asperiores
+     debitis eum illum, doloribus, sunt quasi 
+     maiores molestiae facere aliquid, harum quidem 
+     dignissimos laboriosam quos illo praesentium atque.</p>
+  {%endblock content14%}
+   {%block content15%} 
+  <a href="https://www.sabaricentralschool.com/aims-objectives/">
+    <h3>IMPORTANCE</h3>
+  </a>
+  <p>Lorem ipsum dolor sit amet consectetur, 
+    adipisicing elit. Earum ab nam asperiores
+     debitis eum illum, doloribus, sunt quasi 
+     maiores molestiae facere aliquid, harum quidem 
+     dignissimos laboriosam quos illo praesentium atque.</p>
+  {%endblock content15%}
+   {%block content16%} 
+  <h1>PHOTOS</h1>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate consectetur nesciunt beatae
+     vero pariatur, quis placeat ut. Quisquam eligendi odit molestias veritatis commodi voluptatum nobis 
+     nulla dolores, porro ipsum dolorem.</p>
+  {%endblock content16%}
+</body>
+</html>
